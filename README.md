@@ -3,8 +3,6 @@
 > **Vitrine.** O código-fonte deste sistema é privado. Este repositório mostra o que o sistema faz.
 > Projeto sob gestão de [David Araújo](https://www.linkedin.com/in/davidjaraujo) · INTERA Technology
 
-![Conversa com o agente](screenshots/01-conversa.png)
-
 ## O problema
 
 Gestores e equipes de campo vivem no WhatsApp, mas os dados precisam chegar ao sistema de gestão. Redigitar tudo custa tempo e gera erros.
